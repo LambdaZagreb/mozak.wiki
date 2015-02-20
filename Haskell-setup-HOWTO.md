@@ -14,6 +14,7 @@
 4. More info can be found here: https://registry.hub.docker.com/_/haskell/
 
 # Install Cabal and GHC locally on your machine:
+** Note: only for Debian/Ubuntu Linux distros **
 
 1. Clone the install repo: `git clone https://github.com/denibertovic/haskell-install`
 2. Install: `cd haskell-install && make install`
