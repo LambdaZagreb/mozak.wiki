@@ -11,6 +11,7 @@
 1. Run container (with code mounted in the vm): `docker run -i -v /path/to/mycode:/tmp/mycode -t haskell /bin/bash`
 2. `cd /tmp/mycode`
 3. Run repl: `ghci`
+4. More info can be found here: https://registry.hub.docker.com/_/haskell/
 
 # Install Cabal and GHC locally on your machine:
 
